@@ -6,6 +6,36 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
+:root {
+  --vault-bg: #060b10;
+  --vault-panel: #0c141d;
+  --vault-border: rgba(56, 189, 248, 0.16);
+  --vault-accent: #10b981;
+  --vault-warn: #f59e0b;
+  --vault-danger: #f43f5e;
+}
+
 body {
   font-family: var(--font-sans);
+  background-color: var(--vault-bg);
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(16, 185, 129, 0.08), transparent 45%),
+    radial-gradient(circle at 85% 12%, rgba(56, 189, 248, 0.06), transparent 40%);
+}
+
+.cyber-grid-surface {
+  background-size: 28px 28px;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+}
+
+.terminal-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.4);
+  border-radius: 9999px;
 }

@@ -1,0 +1,9 @@
+[project]
+name = "passvault-auditor-cli"
+version = "1.1.0"
+description = "Python CLI companion & TypeScript web dashboard for PassVault Enterprise"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+passvault = "engine.passvault:main"
